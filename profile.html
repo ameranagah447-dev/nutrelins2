@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrelins | Your Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutrelins<span>.</span></a>
+    </header>
+
+    <main class="welcome">
+        <section class="welcome-content">
+            <p class="tagline">LET'S GET TO KNOW YOU</p>
+
+            <h1>Your <span>Profile.</span></h1>
+
+            <p class="description">
+                Tell us a little about yourself to create
+                a nutrition experience that fits your needs.
+            </p>
+
+            <form id="profile-form">
+
+                <input type="text" id="user-name"
+                    placeholder="Your Name" required>
+
+                <input type="number" id="user-age"
+                    placeholder="Your Age" min="1" max="120" required>
+
+                <button type="submit">
+                    Continue →
+                </button>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

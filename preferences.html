@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Preferences | Nutrelins</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Nutrelins<span>.</span></div>
+    </nav>
+
+    <main class="preferences-page">
+
+        <div class="preferences-container">
+
+            <p class="step-label">STEP 3 — YOUR FOOD PROFILE</p>
+
+            <h1>What do you <span>enjoy eating?</span></h1>
+
+            <p class="preferences-description">
+                Tell us about your food preferences so we can suggest meals you'll love.
+            </p>
+<a href="allergy.html" class="back-button">← Back</a>
+            
+            <form id="preferences-form">
+
+                <!-- Foods You Like -->
+                <div class="preference-section">
+
+                    <h3>Foods you like</h3>
+
+                    <p>Select the foods you enjoy.</p>
+
+                    <div class="preferences-grid">
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Fruits">
+                            <span>Fruits</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Vegetables">
+                            <span>Vegetables</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Chicken">
+                            <span>Chicken</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Fish">
+                            <span>Fish</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Rice">
+                            <span>Rice</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Pasta">
+                            <span>Pasta</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Meat">
+                            <span>Meat</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="checkbox" name="likes" value="Legumes">
+                            <span>Legumes</span>
+                        </label>
+
+                    </div>
+                </div>
+
+
+                <!-- Foods You Dislike -->
+                <div class="preference-section dislikes-section">
+
+                    <h3>Foods you dislike</h3>
+
+                    <p>Let us know what you prefer to avoid.</p>
+
+                    <textarea
+                        id="disliked-foods"
+                        placeholder="e.g. Mushrooms, onions, seafood..."
+                        rows="3">
+                    </textarea>
+
+                </div>
+
+
+                <!-- Nutrition Goal -->
+                <div class="preference-section goal-section">
+
+                    <h3>Your Nutrition Goal</h3>
+
+                    <p>What would you like your meal plan to focus on?</p>
+
+                    <div class="preferences-grid">
+
+                        <label class="preference-option">
+                            <input type="radio" name="nutrition-goal" value="Balanced Diet">
+                            <span>Balanced Diet</span>
+                        </label>
+                        <label class="preference-option">
+                            <input type="radio" name="nutrition-goal" value="Weight Loss">
+                            <span>Weight Loss</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="radio" name="nutrition-goal" value="Weight Gain">
+                            <span>Weight Gain</span>
+                        </label>
+
+                        <label class="preference-option">
+                            <input type="radio" name="nutrition-goal" value="Healthy Eating">
+                            <span>Healthy Eating</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Continue Button -->
+                <button type="submit" class="main-button">
+                    Continue →
+                </button>
+
+            </form>
+
+            <p class="preferences-note">
+                Your preferences help personalize your meal suggestions.
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

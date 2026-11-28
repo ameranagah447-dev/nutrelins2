@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scan Product | Nutrelins</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="scan.css">
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+
+    <main class="scan-page">
+
+        <a href="home.html" class="back-link">← Back to Home</a>
+
+        <section class="scan-header">
+            <h1>Food <span>Scanner</span></h1>
+            <p>
+                Scan a food product barcode to check for allergens
+                based on your allergy profile.
+            </p>
+        </section>
+
+        <section class="scanner-card">
+
+            <div class="scanner-icon">📷</div>
+
+            <h2>Scan Your Product</h2>
+
+            <p class="scanner-description">
+                Place the product barcode in front of your camera.
+            </p>
+
+            <div id="reader"></div>
+
+            <button id="start-scan" class="scan-button">
+                Start Camera
+            </button>
+
+            <button id="stop-scan" class="stop-button" hidden>
+                Stop Camera
+            </button>
+
+            <div class="manual-section">
+                <p>Or enter the barcode manually</p>
+
+                <div class="manual-input">
+                    <input
+                        type="text"
+                        id="barcode-input"
+                        placeholder="Enter product barcode"
+                    >
+
+                    <button id="search-barcode">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="result-section" class="result-section" hidden>
+            <h2>Product Information</h2>
+            <div id="product-result"></div>
+        </section>
+
+        <p class="scan-note">
+            Nutrelins provides food-allergy information for awareness.
+            Always check the product label before consumption.
+        </p>
+
+    </main>
+
+    <script src="scan.js"></script>
+
+</body>
+</html>

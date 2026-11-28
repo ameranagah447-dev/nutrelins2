@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrelins | Allergy Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutrelins<span>.</span></a>
+    </header>
+
+    <main class="allergy-page">
+
+        <section class="allergy-container">
+
+            <p class="tagline">STEP 2 — YOUR HEALTH PROFILE</p>
+
+            <h1>Do you have any <span>food allergies?</span></h1>
+
+            <p class="description">
+                Select all the foods you're allergic to.
+                This helps us identify foods that may not be
+                suitable for you.
+            </p>
+
+            <form id="allergy-form">
+
+                <div class="allergy-grid">
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Milk">
+                        <span>Milk & Dairy</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Eggs">
+                        <span>Eggs</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Peanuts">
+                        <span>Peanuts</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Tree Nuts">
+                        <span>Tree Nuts</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Wheat">
+                        <span>Wheat</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Soy">
+                        <span>Soy</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Fish">
+                        <span>Fish</span>
+                    </label>
+
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergy" value="Shellfish">
+                        <span>Shellfish</span>
+                    </label>
+
+                </div>
+
+                <div class="other-allergy">
+                    <label for="other-allergy">Other allergies?</label>
+                    <input
+                        type="text"
+                        id="other-allergy"
+                        placeholder="Enter another food allergy"
+                    >
+                </div>
+
+                <label class="no-allergy-option">
+                    <input type="checkbox" id="no-allergy">
+                    <span>I don't have any known food allergies</span>
+                </label>
+
+                <button type="submit">
+                    Continue →
+                </button>
+
+            </form>
+
+            <p class="allergy-note">
+                Your health information is used to personalize your food experience.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
